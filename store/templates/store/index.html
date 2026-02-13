@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élysée Parfums - Luxury Fragrances</title>
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+    
+    <!-- External Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    
+    <!-- Local Styles -->
+    <link rel="stylesheet" href="{% static 'store/css/styles.css' %}">
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Utils -->
+    <script src="{% static 'store/js/utils.js' %}"></script>
+    
+    <!-- Components -->
+    <script type="text/babel" src="{% static 'store/js/components/FloatingParticles.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/components/Navbar.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/components/SpatialShowcase.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/components/FloatingHelpWidget.js' %}"></script>
+    
+    <!-- Pages -->
+    <script type="text/babel" src="{% static 'store/js/pages/HomePage.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/pages/ShopPage.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/pages/PerfumeDetailPage.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/pages/OrderSuccessPage.js' %}"></script>
+    <script type="text/babel" src="{% static 'store/js/pages/TrackOrderPage.js' %}"></script>
+    
+    <!-- Main App -->
+    <script type="text/babel" src="{% static 'store/js/app.js' %}"></script>
+</body>
+</html>
