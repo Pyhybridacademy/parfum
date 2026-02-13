@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-c^^#fa5s1qy6ljn)3#lfy!08l3$v59l#9nc)=3w4%$eb%o%+#@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -145,3 +145,9 @@ REST_FRAMEWORK = {
 # File upload settings
 FILE_UPLOAD_MAX_MEMORY_SIZE = 5242880  # 5MB
 FILE_UPLOAD_PERMISSIONS = 0o644
+
+
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://parfum-63am.onrender.com",
+]
